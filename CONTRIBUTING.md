@@ -38,7 +38,7 @@ allowed to reduce the set of Node.js versions tested against.
 ### Style
 
 This project does not use automated means to format or style the code. Follow
-the existing style as best you can, the maintainer's preferences regarding style
+the existing style as best you can. The maintainer's preferences regarding style
 should always be followed.
 
 Use tabs for JavaScript and spaces for JSON, MarkDown, and YAML.
